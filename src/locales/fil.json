@@ -4,7 +4,6 @@
   "nav": {
     "about": "Tungkol sa Amin",
     "industries": "Mga Industriya",
-    "products": "Mga Produkto",
     "contact": "Makipag-ugnayan"
   },
   "themeLabel": "Lumipat sa maliwanag o madilim na mode",
@@ -77,9 +76,6 @@
     "Digital Media at mga Serbisyo",
     "Teknolohiyang Geospatial"
   ],
-  "products": {
-    "title": "Mga Produkto"
-  },
   "contact": {
     "title": "Bumuo Tayo ng Hinaharap Nang Magkasama"
   },

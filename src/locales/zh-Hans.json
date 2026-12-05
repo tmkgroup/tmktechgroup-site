@@ -4,7 +4,6 @@
   "nav": {
     "about": "关于我们",
     "industries": "业务领域",
-    "products": "产品中心",
     "contact": "联系我们"
   },
   "themeLabel": "切换明亮或暗黑模式",
@@ -77,9 +76,6 @@
     "数字媒体与服务",
     "地理空间科技"
   ],
-  "products": {
-    "title": "产品中心"
-  },
   "contact": {
     "title": "共创美好未来"
   },

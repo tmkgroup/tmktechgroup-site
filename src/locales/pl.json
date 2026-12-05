@@ -4,7 +4,6 @@
   "nav": {
     "about": "O nas",
     "industries": "Branże",
-    "products": "Produkty",
     "contact": "Kontakt"
   },
   "themeLabel": "Przełącz tryb jasny lub ciemny",
@@ -77,9 +76,6 @@
     "Media cyfrowe i usługi",
     "Technologie geoprzestrzenne"
   ],
-  "products": {
-    "title": "Produkty"
-  },
   "contact": {
     "title": "Zbudujmy razem przyszłość"
   },

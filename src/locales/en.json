@@ -1,7 +1,11 @@
 {
   "title": "TMK Tech Group | Technology Without Boundaries",
   "description": "TMK Tech Group is a technology brand focused on developing digital products and solutions for individuals, businesses, and communities worldwide.",
-  "nav": { "about": "About", "industries": "Industries", "products": "Products", "contact": "Contact" },
+  "nav": {
+    "about": "About",
+    "industries": "Industries",
+    "contact": "Contact"
+  },
   "themeLabel": "Switch light or dark mode",
   "langLabel": "Language",
   "hero": {
@@ -28,16 +32,40 @@
   "values": {
     "title": "Core values",
     "items": [
-      ["Innovation", "Continuously explore, learn, and improve to create new value."],
-      ["Quality", "Prioritize reliability, performance, and user experience in every product."],
-      ["Integrity", "Act with transparency, accountability, and integrity."],
-      ["User Focus", "Put real user needs and interests at the center of our decisions."],
-      ["Security & Privacy", "Prioritize information security and privacy from the design stage."],
-      ["Global Mindset", "Embrace diversity and strive for worldwide accessibility."],
-      ["Sustainable Growth", "Pursue lasting value and continuous improvement."]
+      [
+        "Innovation",
+        "Continuously explore, learn, and improve to create new value."
+      ],
+      [
+        "Quality",
+        "Prioritize reliability, performance, and user experience in every product."
+      ],
+      [
+        "Integrity",
+        "Act with transparency, accountability, and integrity."
+      ],
+      [
+        "User Focus",
+        "Put real user needs and interests at the center of our decisions."
+      ],
+      [
+        "Security & Privacy",
+        "Prioritize information security and privacy from the design stage."
+      ],
+      [
+        "Global Mindset",
+        "Embrace diversity and strive for worldwide accessibility."
+      ],
+      [
+        "Sustainable Growth",
+        "Pursue lasting value and continuous improvement."
+      ]
     ]
   },
-  "industriesSection": { "title": "Our Industries", "sub": "Technology across multiple industries" },
+  "industriesSection": {
+    "title": "Our Industries",
+    "sub": "Technology across multiple industries"
+  },
   "industries": [
     "Software & Mobile Applications",
     "Game & Interactive Entertainment",
@@ -48,7 +76,11 @@
     "Digital Media & Services",
     "Geospatial Technology"
   ],
-  "products": { "title": "Products" },
-  "contact": { "title": "Let’s Build the Future Together" },
-  "footer": { "privacy": "Privacy Policy", "copyright": "© 2026 TMK Tech Group." }
+  "contact": {
+    "title": "Let’s Build the Future Together"
+  },
+  "footer": {
+    "privacy": "Privacy Policy",
+    "copyright": "© 2026 TMK Tech Group."
+  }
 }

@@ -4,7 +4,6 @@
   "nav": {
     "about": "Tentang Kami",
     "industries": "Industri",
-    "products": "Produk",
     "contact": "Kontak"
   },
   "themeLabel": "Beralih mode terang atau gelap",
@@ -77,9 +76,6 @@
     "Media & Layanan Digital",
     "Teknologi Geospasial"
   ],
-  "products": {
-    "title": "Produk"
-  },
   "contact": {
     "title": "Mari Membangun Masa Depan Bersama"
   },

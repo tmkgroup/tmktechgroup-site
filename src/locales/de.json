@@ -4,7 +4,6 @@
   "nav": {
     "about": "Über uns",
     "industries": "Branchen",
-    "products": "Produkte",
     "contact": "Kontakt"
   },
   "themeLabel": "Hellen oder dunklen Modus wechseln",
@@ -77,9 +76,6 @@
     "Digitale Medien & Dienste",
     "Geospatial-Technologie"
   ],
-  "products": {
-    "title": "Produkte"
-  },
   "contact": {
     "title": "Lassen Sie uns gemeinsam die Zukunft gestalten"
   },

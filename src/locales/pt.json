@@ -4,7 +4,6 @@
   "nav": {
     "about": "Sobre",
     "industries": "Setores",
-    "products": "Produtos",
     "contact": "Contacto"
   },
   "themeLabel": "Alternar modo claro ou escuro",
@@ -77,9 +76,6 @@
     "Meios Digitais e Serviços",
     "Tecnologia Geoespacial"
   ],
-  "products": {
-    "title": "Produtos"
-  },
   "contact": {
     "title": "Vamos Construir o Futuro Juntos"
   },

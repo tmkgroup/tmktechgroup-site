@@ -4,7 +4,6 @@
   "nav": {
     "about": "Hakkımızda",
     "industries": "Sektörler",
-    "products": "Ürünler",
     "contact": "İletişim"
   },
   "themeLabel": "Açık veya karanlık moda geç",
@@ -77,9 +76,6 @@
     "Dijital Medya ve Hizmetler",
     "Coğrafi Bilgi Teknolojileri"
   ],
-  "products": {
-    "title": "Ürünler"
-  },
   "contact": {
     "title": "Geleceği Birlikte İnşa Edelim"
   },

@@ -4,7 +4,6 @@
   "nav": {
     "about": "Kuhusu Sisi",
     "industries": "Sekta",
-    "products": "Bidhaa",
     "contact": "Mawasiliano"
   },
   "themeLabel": "Badili kati ya hali ya mwanga na kiza",
@@ -77,9 +76,6 @@
     "Vyombo vya Habari vya Kidijitali na Huduma",
     "Teknolojia ya Maeneo"
   ],
-  "products": {
-    "title": "Bidhaa"
-  },
   "contact": {
     "title": "Tujenge Mustakabali Pamoja"
   },

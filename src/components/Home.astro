@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { LANGS, strings, langInfo, pathOf, industryIcons, valueIcons, contactEmail, privacyUrl, storeLinks, type Lang } from '../i18n';
+import { LANGS, strings, langInfo, pathOf, industryIcons, valueIcons, contactEmail, privacyUrl, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -68,7 +68,6 @@ const langMap = Object.fromEntries(LANGS.map((l) => [l[0], pathOf(l[0])]));
       <nav class="flex items-center gap-3 text-[0.95rem] sm:gap-5">
         <a href="#about" class="hidden no-underline hover:underline sm:inline">{c.nav.about}</a>
         <a href="#industries" class="hidden no-underline hover:underline sm:inline">{c.nav.industries}</a>
-        <a href="#products" class="hidden no-underline hover:underline sm:inline">{c.nav.products}</a>
         <a href="#contact" class="hidden no-underline hover:underline sm:inline">{c.nav.contact}</a>
         <select id="lang" aria-label={c.langLabel} title={c.langLabel}
           class="h-9 max-w-[9rem] cursor-pointer rounded-full border border-[var(--line)] bg-[var(--bg)] px-3 text-[0.9rem] text-[var(--ink)]">
@@ -140,19 +139,6 @@ const langMap = Object.fromEntries(LANGS.map((l) => [l[0], pathOf(l[0])]));
             </li>
           ))}
         </ul>
-      </section>
-
-      <section id="products" class="wrap grid gap-8 border-b border-[var(--line)] py-20 md:grid-cols-[1fr_2fr]">
-        <div>
-          <img src={ic('software-mobile')} alt="" width="56" height="56" class="mb-5 size-14" />
-          <h2 class="m-0 text-3xl font-semibold leading-tight tracking-tight">{c.products.title}</h2>
-        </div>
-        <div class="flex flex-wrap items-start gap-4">
-          <a href={storeLinks.appStore} target="_blank" rel="noopener"
-            class="inline-flex items-center rounded-full bg-[#1463ff] px-6 py-3 font-semibold text-white no-underline hover:opacity-90">App Store</a>
-          <a href={storeLinks.googlePlay} target="_blank" rel="noopener"
-            class="inline-flex items-center rounded-full bg-[#1463ff] px-6 py-3 font-semibold text-white no-underline hover:opacity-90">Google Play</a>
-        </div>
       </section>
 
       <section id="contact" class="wrap py-24">

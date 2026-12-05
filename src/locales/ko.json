@@ -4,7 +4,6 @@
   "nav": {
     "about": "소개",
     "industries": "산업 분야",
-    "products": "제품",
     "contact": "문의하기"
   },
   "themeLabel": "라이트 또는 다크 모드 전환",
@@ -77,9 +76,6 @@
     "디지털 미디어 및 서비스",
     "공간 정보 기술"
   ],
-  "products": {
-    "title": "제품"
-  },
   "contact": {
     "title": "함께 미래를 만들어 갑시다"
   },

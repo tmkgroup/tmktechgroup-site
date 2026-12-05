@@ -67,10 +67,3 @@ export const valueIcons = [
 
 export const contactEmail = 'contact@tmktechgroup.com';
 export const privacyUrl = 'https://privacy.tmktechgroup.com/';
-
-// Tab Products: gan cua hang nha phat trien, khong gan tung app (anh 2026-12-05:
-// "gan cua hang chu ko gan san pham de khoi mat cong cap nhat"). Do 2026-12-05: ca hai tra 200.
-export const storeLinks = {
-  appStore: 'https://apps.apple.com/developer/id6823841841',
-  googlePlay: 'https://play.google.com/store/apps/developer?id=TMK+Tech+Group',
-};

@@ -4,7 +4,6 @@
   "nav": {
     "about": "關於我們",
     "industries": "產業領域",
-    "products": "產品服務",
     "contact": "聯絡我們"
   },
   "themeLabel": "切換淺色或深色模式",
@@ -77,9 +76,6 @@
     "數位媒體與服務",
     "空間地理科技"
   ],
-  "products": {
-    "title": "產品服務"
-  },
   "contact": {
     "title": "攜手共創未來"
   },

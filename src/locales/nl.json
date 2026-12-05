@@ -4,7 +4,6 @@
   "nav": {
     "about": "Over ons",
     "industries": "Sectoren",
-    "products": "Producten",
     "contact": "Contact"
   },
   "themeLabel": "Schakel lichte of donkere modus in",
@@ -77,9 +76,6 @@
     "Digitale media & Diensten",
     "Geospatiale technologie"
   ],
-  "products": {
-    "title": "Producten"
-  },
   "contact": {
     "title": "Laten we samen de toekomst bouwen"
   },

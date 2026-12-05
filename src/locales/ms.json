@@ -4,7 +4,6 @@
   "nav": {
     "about": "Tentang Kami",
     "industries": "Industri",
-    "products": "Produk",
     "contact": "Hubungi"
   },
   "themeLabel": "Tukar mod terang atau gelap",
@@ -77,9 +76,6 @@
     "Media & Perkhidmatan Digital",
     "Teknologi Geospatial"
   ],
-  "products": {
-    "title": "Produk"
-  },
   "contact": {
     "title": "Mari Bina Masa Depan Bersama"
   },
