@@ -1,0 +1,90 @@
+{
+  "title": "TMK Tech Group | Fasaha Ba Tare Da Iyakoki Ba",
+  "description": "TMK Tech Group alamar fasaha ce da ke mayar da hankali kan haɓaka samfuran dijital da hanyoyin warware matsala ga mutane, kasuwanni, da al'ummomi a duniya.",
+  "nav": {
+    "about": "Game da mu",
+    "industries": "Bangarorin Kasuwanci",
+    "products": "Samfura",
+    "contact": "Tuntuba"
+  },
+  "themeLabel": "Sauya tsarin haske ko duhu",
+  "langLabel": "Harshe",
+  "hero": {
+    "title": "Fasaha Ba Tare Da Iyakoki Ba.",
+    "lead": "Gina ingantattun kwarewar dijital ga mutane, kasuwanni, da duniyar da ke haɗe da juna.",
+    "sub": "Wanda sabuntawa ke jagoranta, da gaskiya ke jagorantar hanyarsa, sannan ya mayar da hankali kan kyakkyawar makomar dijital.",
+    "promise": "Ba mu da tabbacin shine mafi kyau ba, amma muna da tabbacin za mu ci gaba da inganta shi."
+  },
+  "about": {
+    "title": "Alama da Turba",
+    "body": [
+      "TMK Tech Group alamar fasaha ce da ke mayar da hankali kan haɓaka samfuran dijital da hanyoyin warware matsala ga mutane, kasuwanni, da al'ummomi a duniya. Muna nufin haɗa fasaha, ƙira ta musamman, da kwarewar mai amfani don samar da ingantaccen amfani a rayuwar yau da kullum da aiki.",
+      "Dabarun haɓakawa namu shine gina yanayin fasaha mai bambancin gaske tare da mayar da hankali kan ingancin samfur, ikon haɓaka, tsaro, da sabuntawa mai ɗorewa. Muna bin hangen nesa na duniya, muna mutunta bambancin harshe da al'ada, sannan muna karɓar haɓaka mai ɗorewa ta dogon lokaci."
+    ]
+  },
+  "vision": {
+    "title": "Hangen Nesa",
+    "body": "Zama alamar fasaha ta duniya da aka amince da ita, wacce ke ba da gudummawa ga kyakkyawar makomar dijital mai kaifin basira, mafi aminci, mafi haɗuwa, da samuwa ga kowa."
+  },
+  "mission": {
+    "title": "Manufa",
+    "body": "Haɓaka samfuran fasaha da hanyoyin warware matsala masu amfani, abin dogaro, da samuwa; maida tunani na ƙira zuwa ƙimar aikace-aikace; inganta rayuwar yau da kullum da haɓaka aiki; da mutunta sirri da muradun masu amfani."
+  },
+  "values": {
+    "title": "Mahimman Ƙirori",
+    "items": [
+      [
+        "Sabuntawa",
+        "Bincika, koyo, da inganta akai-akai don ƙirƙirar sabuwar ƙima."
+      ],
+      [
+        "Inganci",
+        "Ba da fifiko kan aminci, ingancin aiki, da kwarewar mai amfani a kowane samfur."
+      ],
+      [
+        "Gaskiya da Adalci",
+        "Aiki tare da bayyana gaskiya, ɗaukar nauyi, da amincin halayya."
+      ],
+      [
+        "Mayar da Hankali kan Mai Amfani",
+        "Sanya ainihin bukatu da muradun mai amfani a cibiyar shawarwarinmu."
+      ],
+      [
+        "Tsaro da Sirri",
+        "Ba da fifiko kan tsaron bayanai da sirri tun daga matakin ƙira."
+      ],
+      [
+        "Hangen Nesa na Duniya",
+        "Karɓar bambancin al'adu da ƙoƙarin tabbatar da samuwa a duk duniya."
+      ],
+      [
+        "Haɓaka Mai Ɗorewa",
+        "Neman ƙima mai ɗorewa da ci gaba da inganta aiki."
+      ]
+    ]
+  },
+  "industriesSection": {
+    "title": "Bangarorin Kasuwancinmu",
+    "sub": "Fasaha a duk faɗin bangarori da dama"
+  },
+  "industries": [
+    "Manhajjoji & Aikace-aikacen Wayar Tafi-da-Gidanka",
+    "Wasanni & Nishaɗi Mai Motsi",
+    "Basirar Ƙirƙira",
+    "Hanyoyin Warware Matsala na Kamfanoni",
+    "Fasahar Ilimi",
+    "Tsaron Yanar Gizo & Fasahar Bayanai",
+    "Kafofin Labarai na Dijital & Ayyuka",
+    "Fasahar Wuri da Yanayin Ƙasa"
+  ],
+  "products": {
+    "title": "Samfura"
+  },
+  "contact": {
+    "title": "Mu Gina Makomarmu Tare"
+  },
+  "footer": {
+    "privacy": "Manufar Sirri",
+    "copyright": "© 2026 TMK Tech Group."
+  }
+}

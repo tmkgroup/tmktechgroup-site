@@ -1,0 +1,90 @@
+{
+  "title": "TMK Tech Group | Teknolohiyang Walang Hangganan",
+  "description": "Ang TMK Tech Group ay isang brand ng teknolohiya na nakatutok sa pagbuo ng mga digital na produkto at solusyon para sa mga indibidwal, negosyo, at pamayanan sa buong mundo.",
+  "nav": {
+    "about": "Tungkol sa Amin",
+    "industries": "Mga Industriya",
+    "products": "Mga Produkto",
+    "contact": "Makipag-ugnayan"
+  },
+  "themeLabel": "Lumipat sa maliwanag o madilim na mode",
+  "langLabel": "Wika",
+  "hero": {
+    "title": "Teknolohiyang Walang Hangganan.",
+    "lead": "Pagbuo ng mga makabuluhang digital na karanasan para sa mga tao, negosyo, at sa isang konektadong mundo.",
+    "sub": "Itinutulak ng inobasyon, ginagabayan ng integridad, at nakatutok sa mas magandang digital na hinaharap.",
+    "promise": "Hindi kami sigurado kung ito na ang pinakamahusay, ngunit sigurado kaming patuloy namin itong pagbubutihin."
+  },
+  "about": {
+    "title": "Brand at direksyon",
+    "body": [
+      "Ang TMK Tech Group ay isang brand ng teknolohiya na nakatutok sa pagbuo ng mga digital na produkto at solusyon para sa mga indibidwal, negosyo, at pamayanan sa buong mundo. Layunin naming pagsamahin ang teknolohiya, pagiging malikhain, at karanasan ng gumagamit upang maghatid ng makabuluhang halaga sa pang-araw-araw na buhay at trabaho.",
+      "Ang aming estratehiya sa pagpapaunlad ay bumuo ng isang magkakaibang ecosystem ng teknolohiya na may pagtuon sa kalidad ng produkto, scalability, seguridad, at patuloy na inobasyon. Pinaiiral namin ang isang pandaigdigang pananaw, iginagalang ang pagkakaiba-iba sa wika at kultura, at pinanghahawakan ang napapanatili at pangmatagalang paglago."
+    ]
+  },
+  "vision": {
+    "title": "Pananaw",
+    "body": "Maging isang mapagkakatiwalaang pandaigdigang brand ng teknolohiya, na nag-aambag sa mas matalino, mas ligtas, mas konektado, at mas madaling ma-access na digital na hinaharap para sa lahat."
+  },
+  "mission": {
+    "title": "Misyon",
+    "body": "Bumuo ng mga kapaki-pakinabang, maaasahan, at madaling ma-access na mga produkto at solusyon sa teknolohiya; gawing praktikal na halaga ang mga malikhaing ideya; pagbutihin ang pang-araw-araw na buhay at pagiging produktibo; at igalang ang privacy at mga interes ng mga gumagamit."
+  },
+  "values": {
+    "title": "Mga pangunahing pagpapahalaga",
+    "items": [
+      [
+        "Inobasyon",
+        "Patuloy na magsaliksik, matuto, at magpakahusay upang lumikha ng bagong halaga."
+      ],
+      [
+        "Kalidad",
+        "Bigyang-priyoridad ang pagiging maaasahan, pagganap, at karanasan ng gumagamit sa bawat produkto."
+      ],
+      [
+        "Integridad",
+        "Kumilos nang may pagiging transparent, pananagutan, at integridad."
+      ],
+      [
+        "Pagtuon sa Gumagamit",
+        "Ilagay ang mga tunay na pangangailangan at interes ng gumagamit sa gitna ng aming mga desisyon."
+      ],
+      [
+        "Seguridad at Privacy",
+        "Bigyang-priyoridad ang seguridad ng impormasyon at privacy mula pa sa yugto ng pagdidisenyo."
+      ],
+      [
+        "Pandaigdigang Kaisipan",
+        "Yakapin ang pagkakaiba-iba at magsikap para sa pandaigdigang pagkakagamit."
+      ],
+      [
+        "Napapanatiling Paglago",
+        "Magsikap para sa pangmatagalang halaga at patuloy na pagpapabuti."
+      ]
+    ]
+  },
+  "industriesSection": {
+    "title": "Ang Aming mga Industriya",
+    "sub": "Teknolohiya sa iba't ibang industriya"
+  },
+  "industries": [
+    "Software at mga Mobile Application",
+    "Laro at Interactive na Libangan",
+    "Artificial Intelligence",
+    "Mga Solusyon para sa Negosyo",
+    "Teknolohiya sa Edukasyon",
+    "Cybersecurity at Teknolohiya ng Data",
+    "Digital Media at mga Serbisyo",
+    "Teknolohiyang Geospatial"
+  ],
+  "products": {
+    "title": "Mga Produkto"
+  },
+  "contact": {
+    "title": "Bumuo Tayo ng Hinaharap Nang Magkasama"
+  },
+  "footer": {
+    "privacy": "Patakaran sa Privacy",
+    "copyright": "© 2026 TMK Tech Group."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "title": "TMK Tech Group | Teknologi Tanpa Sempadan",
+  "description": "TMK Tech Group ialah jenama teknologi yang berfokus pada pembangunan produk dan penyelesaian digital untuk individu, perniagaan, dan komuniti di seluruh dunia.",
+  "nav": {
+    "about": "Tentang Kami",
+    "industries": "Industri",
+    "products": "Produk",
+    "contact": "Hubungi"
+  },
+  "themeLabel": "Tukar mod terang atau gelap",
+  "langLabel": "Bahasa",
+  "hero": {
+    "title": "Teknologi Tanpa Sempadan.",
+    "lead": "Membina pengalaman digital yang bermakna untuk manusia, perniagaan, dan dunia yang terhubung.",
+    "sub": "Didorong oleh inovasi, dipimpin oleh integriti, dan berfokus pada masa depan digital yang lebih baik.",
+    "promise": "Kami tidak pasti ia yang terbaik, tetapi kami pasti kami akan terus menjadikannya lebih baik."
+  },
+  "about": {
+    "title": "Jenama dan hala tuju",
+    "body": [
+      "TMK Tech Group ialah jenama teknologi yang berfokus pada pembangunan produk dan penyelesaian digital untuk individu, perniagaan, dan komuniti di seluruh dunia. Kami bertujuan untuk menggabungkan teknologi, kreativiti, dan pengalaman pengguna bagi menyampaikan nilai yang bermakna dalam kehidupan dan pekerjaan seharian.",
+      "Strategi pembangunan kami adalah untuk membina ekosistem teknologi yang pelbagai dengan tumpuan pada kualiti produk, kebolehskalaan, keselamatan, dan inovasi berterusan. Kami mengamalkan pandangan global, menghormati kepelbagaian bahasa dan budaya, serta menerima pertumbuhan jangka panjang yang mampan."
+    ]
+  },
+  "vision": {
+    "title": "Visi",
+    "body": "Menjadi jenama teknologi global yang dipercayai, menyumbang kepada masa depan digital yang lebih pintar, selamat, terhubung, dan mudah diakses untuk semua orang."
+  },
+  "mission": {
+    "title": "Misi",
+    "body": "Membangunkan produk dan penyelesaian teknologi yang berguna, boleh dipercayai, dan mudah diakses; mengubah idea kreatif kepada nilai praktikal; meningkatkan kehidupan seharian dan produktiviti; serta menghormati privasi dan kepentingan pengguna."
+  },
+  "values": {
+    "title": "Nilai teras",
+    "items": [
+      [
+        "Inovasi",
+        "Terus meneroka, belajar, dan menambah baik untuk mencipta nilai baharu."
+      ],
+      [
+        "Kualiti",
+        "Mengutamakan kebolehpercayaan, prestasi, dan pengalaman pengguna dalam setiap produk."
+      ],
+      [
+        "Integriti",
+        "Bertindak dengan ketelusan, kebertanggungjawaban, dan integriti."
+      ],
+      [
+        "Fokus Pengguna",
+        "Meletakkan keperluan dan kepentingan pengguna sebenar di pusat keputusan kami."
+      ],
+      [
+        "Keselamatan & Privasi",
+        "Mengutamakan keselamatan maklumat dan privasi bermula dari peringkat reka bentuk."
+      ],
+      [
+        "Minda Global",
+        "Menerima kepelbagaian dan berusaha untuk kebolehaksesan di seluruh dunia."
+      ],
+      [
+        "Pertumbuhan Mampan",
+        "Mengejar nilai berterusan dan penambahbaikan berterusan."
+      ]
+    ]
+  },
+  "industriesSection": {
+    "title": "Industri Kami",
+    "sub": "Teknologi merentasi pelbagai industri"
+  },
+  "industries": [
+    "Perisian & Aplikasi Mudah Alih",
+    "Permainan & Hiburan Interaktif",
+    "Kecerdasan Buatan",
+    "Penyelesaian Perusahaan",
+    "Teknologi Pendidikan",
+    "Keselamatan Siber & Teknologi Data",
+    "Media & Perkhidmatan Digital",
+    "Teknologi Geospatial"
+  ],
+  "products": {
+    "title": "Produk"
+  },
+  "contact": {
+    "title": "Mari Bina Masa Depan Bersama"
+  },
+  "footer": {
+    "privacy": "Dasar Privasi",
+    "copyright": "© 2026 TMK Tech Group."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "title": "TMK Tech Group | Sınır Tanımayan Teknoloji",
+  "description": "TMK Tech Group, dünya genelindeki bireyler, işletmeler ve topluluklar için dijital ürünler ve çözümler geliştirmeye odaklanmış bir teknoloji markasıdır.",
+  "nav": {
+    "about": "Hakkımızda",
+    "industries": "Sektörler",
+    "products": "Ürünler",
+    "contact": "İletişim"
+  },
+  "themeLabel": "Açık veya karanlık moda geç",
+  "langLabel": "Dil",
+  "hero": {
+    "title": "Sınır Tanımayan Teknoloji.",
+    "lead": "İnsanlar, işletmeler ve birbirine bağlı bir dünya için anlamlı dijital deneyimler inşa ediyoruz.",
+    "sub": "Yenilikçilikle güçlenen, dürüstlükle yön bulan ve daha iyi bir dijital geleceğe odaklanan bir anlayış.",
+    "promise": "En iyisi olduğundan emin değiliz, ancak daha iyi hale getirmeye devam edeceğimizden eminiz."
+  },
+  "about": {
+    "title": "Marka ve yönelim",
+    "body": [
+      "TMK Tech Group, dünya genelindeki bireyler, işletmeler ve topluluklar için dijital ürünler ve çözümler geliştirmeye odaklanmış bir teknoloji markasıdır. Teknoloji, yaratıcılık ve kullanıcı deneyimini birleştirerek günlük yaşamda ve iş hayatında anlamlı bir değer sunmayı hedefliyoruz.",
+      "Geliştirme stratejimiz; ürün kalitesi, ölçeklenebilirlik, güvenlik ve sürekli yenilikçilik odaklı, çeşitlendirilmiş bir teknoloji ekosistemi inşa etmektir. Küresel bir bakış açısı benimsiyor, dilsel ve kültürel çeşitliliğe saygı duyuyor ve sürdürülebilir, uzun vadeli büyümeyi kucaklıyoruz."
+    ]
+  },
+  "vision": {
+    "title": "Vizyon",
+    "body": "Herkes için daha akıllı, daha güvenli, daha bağlantılı ve erişilebilir bir dijital geleceğe katkıda bulunan, güvenilir bir küresel teknoloji markası olmak."
+  },
+  "mission": {
+    "title": "Misyon",
+    "body": "Faydalı, güvenilir ve erişilebilir teknoloji ürünleri ve çözümleri geliştirmek; yaratıcı fikirleri pratik değere dönüştürmek; günlük yaşamı ve verimliliği artırmak; kullanıcıların gizliliğine ve çıkarlarına saygı göstermek."
+  },
+  "values": {
+    "title": "Temel değerler",
+    "items": [
+      [
+        "Yenilikçilik",
+        "Yeni değerler yaratmak için sürekli keşfetmek, öğrenmek ve gelişmek."
+      ],
+      [
+        "Kalite",
+        "Her üründe güvenilirliği, performansı ve kullanıcı deneyimini ön planda tutmak."
+      ],
+      [
+        "Dürüstlük",
+        "Şeffaflık, hesap verebilirlik ve dürüstlükle hareket etmek."
+      ],
+      [
+        "Kullanıcı Odaklılık",
+        "Kararlarımızın merkezine gerçek kullanıcı ihtiyaçlarını ve çıkarlarını koymak."
+      ],
+      [
+        "Güvenlik ve Gizlilik",
+        "Tasarım aşamasından itibaren bilgi güvenliğini ve gizliliği önceliklendirmek."
+      ],
+      [
+        "Küresel Bakış Açısı",
+        "Çeşitliliği kucaklamak ve dünya çapında erişilebilirlik için çalışmak."
+      ],
+      [
+        "Sürdürülebilir Büyüme",
+        "Kalıcı değer ve sürekli gelişim peşinde koşmak."
+      ]
+    ]
+  },
+  "industriesSection": {
+    "title": "Sektörlerimiz",
+    "sub": "Çeşitli sektörlerde teknoloji"
+  },
+  "industries": [
+    "Yazılım ve Mobil Uygulamalar",
+    "Oyun ve İnteraktif Eğlence",
+    "Yapay Zekâ",
+    "Kurumsal Çözümler",
+    "Eğitim Teknolojileri",
+    "Siber Güvenlik ve Veri Teknolojileri",
+    "Dijital Medya ve Hizmetler",
+    "Coğrafi Bilgi Teknolojileri"
+  ],
+  "products": {
+    "title": "Ürünler"
+  },
+  "contact": {
+    "title": "Geleceği Birlikte İnşa Edelim"
+  },
+  "footer": {
+    "privacy": "Gizlilik Politikası",
+    "copyright": "© 2026 TMK Tech Group."
+  }
+}

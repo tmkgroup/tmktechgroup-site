@@ -1,0 +1,90 @@
+{
+  "title": "TMK Tech Group | Technologie zonder grenzen",
+  "description": "TMK Tech Group is een technologiemerk dat gericht is op het ontwikkelen van digitale producten en oplossingen voor individuen, bedrijven en gemeenschappen wereldwijd.",
+  "nav": {
+    "about": "Over ons",
+    "industries": "Sectoren",
+    "products": "Producten",
+    "contact": "Contact"
+  },
+  "themeLabel": "Schakel lichte of donkere modus in",
+  "langLabel": "Taal",
+  "hero": {
+    "title": "Technologie zonder grenzen.",
+    "lead": "Bouwen aan waardevolle digitale ervaringen voor mensen, bedrijven en een verbonden wereld.",
+    "sub": "Gedreven door innovatie, geleid door integriteit en gericht op een betere digitale toekomst.",
+    "promise": "We weten niet zeker of het het beste is, maar we weten zeker dat we het blijven verbeteren."
+  },
+  "about": {
+    "title": "Merk en koers",
+    "body": [
+      "TMK Tech Group is een technologiemerk dat gericht is op het ontwikkelen van digitale producten en oplossingen voor individuen, bedrijven en gemeenschappen wereldwijd. We streven ernaar technologie, creativiteit en gebruikerservaring te combineren om betekenisvolle waarde te leveren in het dagelijks leven en werk.",
+      "Onze ontwikkelingsstrategie is gericht op het bouwen van een gediversifieerd technologie-ecosysteem met een focus op productkwaliteit, schaalbaarheid, beveiliging en voortdurende innovatie. We hanteren een wereldwijde visie, respecteren taalkundige en culturele diversiteit en omarmen duurzame groei op de lange termijn."
+    ]
+  },
+  "vision": {
+    "title": "Visie",
+    "body": "Een betrouwbaar wereldwijd technologiemerk worden dat bijdraagt aan een slimmere, veiligere, meer verbonden en toegankelijke digitale toekomst voor iedereen."
+  },
+  "mission": {
+    "title": "Missie",
+    "body": "Nuttige, betrouwbare en toegankelijke technologieproducten en -oplossingen ontwikkelen; creatieve ideeën omzetten in praktische waarde; het dagelijks leven en de productiviteit verbeteren; en de privacy en belangen van gebruikers respecteren."
+  },
+  "values": {
+    "title": "Kernwaarden",
+    "items": [
+      [
+        "Innovatie",
+        "Voortdurend verkennen, leren en verbeteren om nieuwe waarde te creëren."
+      ],
+      [
+        "Kwaliteit",
+        "Prioriteit geven aan betrouwbaarheid, prestaties en gebruikerservaring in elk product."
+      ],
+      [
+        "Integriteit",
+        "Handelen met transparantie, verantwoordelijkheid en integriteit."
+      ],
+      [
+        "Gebruikersgerichtheid",
+        "Echte behoeften en belangen van gebruikers centraal stellen in onze beslissingen."
+      ],
+      [
+        "Beveiliging & Privacy",
+        "Informatiebeveiliging en privacy prioriteit geven vanaf de ontwerpfase."
+      ],
+      [
+        "Wereldwijde visie",
+        "Diversiteit omarmen en streven naar wereldwijde toegankelijkheid."
+      ],
+      [
+        "Duurzame groei",
+        "Blijvende waarde en voortdurende verbetering nastreven."
+      ]
+    ]
+  },
+  "industriesSection": {
+    "title": "Onze sectoren",
+    "sub": "Technologie in diverse sectoren"
+  },
+  "industries": [
+    "Software & Mobiele applicaties",
+    "Games & Interactief entertainment",
+    "Kunstmatige intelligentie",
+    "Bedrijfsoplossingen",
+    "Educatieve technologie",
+    "Cyberbeveiliging & Datatechnologie",
+    "Digitale media & Diensten",
+    "Geospatiale technologie"
+  ],
+  "products": {
+    "title": "Producten"
+  },
+  "contact": {
+    "title": "Laten we samen de toekomst bouwen"
+  },
+  "footer": {
+    "privacy": "Privacybeleid",
+    "copyright": "© 2026 TMK Tech Group."
+  }
+}

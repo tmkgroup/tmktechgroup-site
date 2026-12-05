@@ -1,0 +1,12 @@
+---
+// 26 trang tieng khac en: /es/, /pt/, ... (trang goc / la en).
+import Home from '../../components/Home.astro';
+import { LANGS } from '../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.filter((l) => l[0] !== 'en').map((l) => ({ params: { lang: l[2] }, props: { code: l[0] } }));
+}
+const { code } = Astro.props;
+---
+
+<Home lang={code} />

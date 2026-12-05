@@ -1,0 +1,90 @@
+{
+  "title": "TMK Tech Group | Teknologi Tanpa Batas",
+  "description": "TMK Tech Group adalah merek teknologi yang berfokus pada pengembangan produk dan solusi digital untuk individu, bisnis, dan masyarakat di seluruh dunia.",
+  "nav": {
+    "about": "Tentang Kami",
+    "industries": "Industri",
+    "products": "Produk",
+    "contact": "Kontak"
+  },
+  "themeLabel": "Beralih mode terang atau gelap",
+  "langLabel": "Bahasa",
+  "hero": {
+    "title": "Teknologi Tanpa Batas.",
+    "lead": "Membangun pengalaman digital yang bermakna bagi individu, bisnis, dan dunia yang terhubung.",
+    "sub": "Didorong oleh inovasi, dipandu oleh integritas, dan berfokus pada masa depan digital yang lebih baik.",
+    "promise": "Kami tidak yakin ini adalah yang terbaik, tetapi kami yakin akan terus membuatnya lebih baik."
+  },
+  "about": {
+    "title": "Merek dan arah tujuan",
+    "body": [
+      "TMK Tech Group adalah merek teknologi yang berfokus pada pengembangan produk dan solusi digital untuk individu, bisnis, dan masyarakat di seluruh dunia. Kami bertujuan untuk menggabungkan teknologi, kreativitas, dan pengalaman pengguna untuk memberikan nilai yang bermakna dalam kehidupan sehari-hari dan pekerjaan.",
+      "Strategi pengembangan kami adalah membangun ekosistem teknologi yang terdiversifikasi dengan fokus pada kualitas produk, skalabilitas, keamanan, dan inovasi berkelanjutan. Kami mengusung pandangan global, menghormati keragaman bahasa dan budaya, serta merangkul pertumbuhan jangka panjang yang berkelanjutan."
+    ]
+  },
+  "vision": {
+    "title": "Visi",
+    "body": "Menjadi merek teknologi global terpercaya, berkontribusi pada masa depan digital yang lebih cerdas, lebih aman, lebih terhubung, dan dapat diakses oleh semua orang."
+  },
+  "mission": {
+    "title": "Misi",
+    "body": "Mengembangkan produk dan solusi teknologi yang bermanfaat, andal, dan mudah diakses; mengubah ide-ide kreatif menjadi nilai praktis; meningkatkan kehidupan sehari-hari dan produktivitas; serta menghormati privasi dan kepentingan pengguna."
+  },
+  "values": {
+    "title": "Nilai-nilai utama",
+    "items": [
+      [
+        "Inovasi",
+        "Terus mengeksplorasi, belajar, dan berkembang untuk menciptakan nilai baru."
+      ],
+      [
+        "Kualitas",
+        "Mengutamakan keandalan, performa, dan pengalaman pengguna dalam setiap produk."
+      ],
+      [
+        "Integritas",
+        "Bertindak dengan transparansi, akuntabilitas, dan integritas."
+      ],
+      [
+        "Fokus pada Pengguna",
+        "Menempatkan kebutuhan dan kepentingan nyata pengguna sebagai pusat dari setiap keputusan kami."
+      ],
+      [
+        "Keamanan & Privasi",
+        "Mengutamakan keamanan informasi dan privasi sejak tahap perancangan."
+      ],
+      [
+        "Pola Pikir Global",
+        "Merangkul keberagaman dan berusaha mencapai aksesibilitas di seluruh dunia."
+      ],
+      [
+        "Pertumbuhan Berkelanjutan",
+        "Mengejar nilai yang bertahan lama dan perbaikan berkesinambungan."
+      ]
+    ]
+  },
+  "industriesSection": {
+    "title": "Industri Kami",
+    "sub": "Teknologi di berbagai sektor industri"
+  },
+  "industries": [
+    "Perangkat Lunak & Aplikasi Seluler",
+    "Game & Hiburan Interaktif",
+    "Kecerdasan Buatan",
+    "Solusi Perusahaan",
+    "Teknologi Pendidikan",
+    "Keamanan Siber & Teknologi Data",
+    "Media & Layanan Digital",
+    "Teknologi Geospasial"
+  ],
+  "products": {
+    "title": "Produk"
+  },
+  "contact": {
+    "title": "Mari Membangun Masa Depan Bersama"
+  },
+  "footer": {
+    "privacy": "Kebijakan Privasi",
+    "copyright": "© 2026 TMK Tech Group."
+  }
+}

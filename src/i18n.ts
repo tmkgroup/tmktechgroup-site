@@ -2,66 +2,75 @@
 // Nguon: TMK_Tech_Group_Brand_Profile.md (ho so thuong hieu anh dua 2026-11-24)
 // va anh chup ChatGPT "Can website chinh thuc" (ten 8 linh vuc, "Technology across multiple industries",
 // "Let's Build the Future Together", email lien he). Cam them cau khong co trong 2 nguon tren.
+// 2026-12-05 anh: "bo tieng viet con lai lam du ngon ngu cac nuoc pho bien truoc"
+// -> 27 ngon ngu dong 1-27 cua E:\Onsite\game\LANGUAGES.md (bo chuan TMK chot 2026-09-29), khong co vi.
+// Chu goc: src/locales/en.json. Ban dich: src/locales/<ma>.json do tools/dich_site.py goi Gemini sinh ra.
 
-export type Lang = 'en';
+import en from './locales/en.json';
 
-export const industries = [
-  { icon: 'software-mobile', name: 'Software & Mobile Applications' },
-  { icon: 'game', name: 'Game & Interactive Entertainment' },
-  { icon: 'ai', name: 'Artificial Intelligence' },
-  { icon: 'enterprise', name: 'Enterprise Solutions' },
-  { icon: 'edtech', name: 'Education Technology' },
-  { icon: 'cybersecurity-data', name: 'Cybersecurity & Data Technology' },
-  { icon: 'digital-media', name: 'Digital Media & Services' },
-  { icon: 'geospatial', name: 'Geospatial Technology' },
+export type Strings = typeof en;
+
+// [ma, ten tu goi (cot "Ten hien thi" LANGUAGES.md), duong dan, rtl]
+export const LANGS = [
+  ['en', 'English', '', false],
+  ['es', 'Español', 'es', false],
+  ['pt', 'Português', 'pt', false],
+  ['fr', 'Français', 'fr', false],
+  ['de', 'Deutsch', 'de', false],
+  ['it', 'Italiano', 'it', false],
+  ['pl', 'Polski', 'pl', false],
+  ['nl', 'Nederlands', 'nl', false],
+  ['ru', 'Русский', 'ru', false],
+  ['uk', 'Українська', 'uk', false],
+  ['tr', 'Türkçe', 'tr', false],
+  ['ar', 'العربية', 'ar', true],
+  ['fa', 'فارسی', 'fa', true],
+  ['ur', 'اردو', 'ur', true],
+  ['hi', 'हिन्दी', 'hi', false],
+  ['bn', 'বাংলা', 'bn', false],
+  ['th', 'ไทย', 'th', false],
+  ['id', 'Indonesia', 'id', false],
+  ['ms', 'Bahasa Melayu', 'ms', false],
+  ['fil', 'Filipino', 'fil', false],
+  ['km', 'ខ្មែរ', 'km', false],
+  ['sw', 'Kiswahili', 'sw', false],
+  ['ha', 'Hausa', 'ha', false],
+  ['zh-Hans', '简体中文', 'zh-hans', false],
+  ['zh-TW', '繁體中文', 'zh-tw', false],
+  ['ja', '日本語', 'ja', false],
+  ['ko', '한국어', 'ko', false],
+] as const;
+
+export type Lang = (typeof LANGS)[number][0];
+
+const files = import.meta.glob<{ default: Strings }>('./locales/*.json', { eager: true });
+
+export function strings(lang: Lang): Strings {
+  const f = files[`./locales/${lang}.json`];
+  if (!f) throw new Error(`Thieu ban dich src/locales/${lang}.json`);
+  return f.default;
+}
+
+export const langInfo = (lang: Lang) => LANGS.find((l) => l[0] === lang)!;
+export const pathOf = (lang: Lang) => {
+  const p = langInfo(lang)[2];
+  return p ? `/${p}/` : '/';
+};
+
+export const industryIcons = [
+  'software-mobile', 'game', 'ai', 'enterprise', 'edtech', 'cybersecurity-data', 'digital-media', 'geospatial',
+] as const;
+
+export const valueIcons = [
+  'innovation', 'quality', 'integrity', 'user-focus', 'security-privacy', 'global-mindset', 'sustainable-growth',
 ] as const;
 
 export const contactEmail = 'contact@tmktechgroup.com';
 export const privacyUrl = 'https://privacy.tmktechgroup.com/';
 
-const en = {
-  htmlLang: 'en',
-  title: 'TMK Tech Group | Technology Without Boundaries',
-  description:
-    'TMK Tech Group is a technology brand focused on developing digital products and solutions for individuals, businesses, and communities worldwide.',
-  nav: { about: 'About', industries: 'Industries', contact: 'Contact' },
-  themeLabel: 'Switch light or dark mode',
-  hero: {
-    title: 'Technology Without Boundaries.',
-    lead: 'Building meaningful digital experiences for people, businesses, and a connected world.',
-    sub: 'Driven by innovation, guided by integrity, and focused on a better digital future.',
-    promise: "We're not sure it's the best, but we're sure we'll keep making it better.",
-  },
-  about: {
-    title: 'Brand and direction',
-    body: [
-      'TMK Tech Group is a technology brand focused on developing digital products and solutions for individuals, businesses, and communities worldwide. We aim to combine technology, creativity, and user experience to deliver meaningful value in everyday life and work.',
-      'Our development strategy is to build a diversified technology ecosystem with a focus on product quality, scalability, security, and continuous innovation. We pursue a global outlook, respect linguistic and cultural diversity, and embrace sustainable, long-term growth.',
-    ],
-  },
-  vision: {
-    title: 'Vision',
-    body: 'To become a trusted global technology brand, contributing to a smarter, safer, more connected, and accessible digital future for everyone.',
-  },
-  mission: {
-    title: 'Mission',
-    body: 'To develop useful, reliable, and accessible technology products and solutions; transform creative ideas into practical value; improve everyday life and productivity; and respect users’ privacy and interests.',
-  },
-  values: {
-    title: 'Core values',
-    items: [
-      ['Innovation', 'Continuously explore, learn, and improve to create new value.', 'innovation'],
-      ['Quality', 'Prioritize reliability, performance, and user experience in every product.', 'quality'],
-      ['Integrity', 'Act with transparency, accountability, and integrity.', 'integrity'],
-      ['User Focus', 'Put real user needs and interests at the center of our decisions.', 'user-focus'],
-      ['Security & Privacy', 'Prioritize information security and privacy from the design stage.', 'security-privacy'],
-      ['Global Mindset', 'Embrace diversity and strive for worldwide accessibility.', 'global-mindset'],
-      ['Sustainable Growth', 'Pursue lasting value and continuous improvement.', 'sustainable-growth'],
-    ],
-  },
-  industriesSection: { title: 'Our Industries', sub: 'Technology across multiple industries' },
-  contact: { title: 'Let’s Build the Future Together' },
-  footer: { privacy: 'Privacy Policy', copyright: '© 2026 TMK Tech Group.' },
+// Tab Products: gan cua hang nha phat trien, khong gan tung app (anh 2026-12-05:
+// "gan cua hang chu ko gan san pham de khoi mat cong cap nhat"). Do 2026-12-05: ca hai tra 200.
+export const storeLinks = {
+  appStore: 'https://apps.apple.com/developer/id6823841841',
+  googlePlay: 'https://play.google.com/store/apps/developer?id=TMK+Tech+Group',
 };
-
-export const t = { en };

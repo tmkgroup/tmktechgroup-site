@@ -1,0 +1,90 @@
+{
+  "title": "TMK Tech Group | Tecnologia Sem Fronteiras",
+  "description": "A TMK Tech Group é uma marca de tecnologia focada no desenvolvimento de produtos e soluções digitais para indivíduos, empresas e comunidades em todo o mundo.",
+  "nav": {
+    "about": "Sobre",
+    "industries": "Setores",
+    "products": "Produtos",
+    "contact": "Contacto"
+  },
+  "themeLabel": "Alternar modo claro ou escuro",
+  "langLabel": "Idioma",
+  "hero": {
+    "title": "Tecnologia Sem Fronteiras.",
+    "lead": "A criar experiências digitais significativas para pessoas, empresas e um mundo conectado.",
+    "sub": "Movidos pela inovação, guiados pela integridade e focados num futuro digital melhor.",
+    "promise": "Não temos a certeza de que seja o melhor, mas temos a certeza de que continuaremos a torná-lo melhor."
+  },
+  "about": {
+    "title": "Marca e direção",
+    "body": [
+      "A TMK Tech Group é uma marca de tecnologia focada no desenvolvimento de produtos e soluções digitais para indivíduos, empresas e comunidades em todo o mundo. O nosso objetivo é combinar tecnologia, criatividade e experiência do utilizador para proporcionar valor significativo no dia a dia e no trabalho.",
+      "A nossa estratégia de desenvolvimento consiste em construir um ecossistema tecnológico diversificado com foco na qualidade do produto, escalabilidade, segurança e inovação contínua. Procuramos uma visão global, respeitamos a diversidade linguística e cultural e abraçamos um crescimento sustentável a longo prazo."
+    ]
+  },
+  "vision": {
+    "title": "Visão",
+    "body": "Tornar-se uma marca global de tecnologia de confiança, contribuindo para um futuro digital mais inteligente, seguro, conectado e acessível para todos."
+  },
+  "mission": {
+    "title": "Missão",
+    "body": "Desenvolver produtos e soluções tecnológicas úteis, fiáveis e acessíveis; transformar ideias criativas em valor prático; melhorar a vida quotidiana e a produtividade; e respeitar a privacidade e os interesses dos utilizadores."
+  },
+  "values": {
+    "title": "Valores fundamentais",
+    "items": [
+      [
+        "Inovação",
+        "Explorar, aprender e melhorar continuamente para criar novo valor."
+      ],
+      [
+        "Qualidade",
+        "Priorizar a fiabilidade, o desempenho e a experiência do utilizador em cada produto."
+      ],
+      [
+        "Integridade",
+        "Agir com transparência, responsabilidade e integridade."
+      ],
+      [
+        "Foco no Utilizador",
+        "Colocar as reais necessidades e interesses dos utilizadores no centro das nossas decisões."
+      ],
+      [
+        "Segurança e Privacidade",
+        "Priorizar a segurança da informação e a privacidade desde a fase de conceção."
+      ],
+      [
+        "Mentalidade Global",
+        "Abraçar a diversidade e empenhar-se pela acessibilidade global."
+      ],
+      [
+        "Crescimento Sustentável",
+        "Procurar valor duradouro e melhoria contínua."
+      ]
+    ]
+  },
+  "industriesSection": {
+    "title": "Os Nossos Setores",
+    "sub": "Tecnologia em múltiplos setores"
+  },
+  "industries": [
+    "Software e Aplicações Móveis",
+    "Jogos e Entretenimento Interativo",
+    "Inteligência Artificial",
+    "Soluções Empresariais",
+    "Tecnologia Educacional",
+    "Cibersegurança e Tecnologia de Dados",
+    "Meios Digitais e Serviços",
+    "Tecnologia Geoespacial"
+  ],
+  "products": {
+    "title": "Produtos"
+  },
+  "contact": {
+    "title": "Vamos Construir o Futuro Juntos"
+  },
+  "footer": {
+    "privacy": "Política de Privacidade",
+    "copyright": "© 2026 TMK Tech Group."
+  }
+}

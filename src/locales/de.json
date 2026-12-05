@@ -1,0 +1,90 @@
+{
+  "title": "TMK Tech Group | Technologie ohne Grenzen",
+  "description": "TMK Tech Group ist eine Technologiemarke, die sich auf die Entwicklung digitaler Produkte und Lösungen für Einzelpersonen, Unternehmen und Gemeinschaften weltweit konzentriert.",
+  "nav": {
+    "about": "Über uns",
+    "industries": "Branchen",
+    "products": "Produkte",
+    "contact": "Kontakt"
+  },
+  "themeLabel": "Hellen oder dunklen Modus wechseln",
+  "langLabel": "Sprache",
+  "hero": {
+    "title": "Technologie ohne Grenzen.",
+    "lead": "Entwicklung bedeutender digitaler Erlebnisse für Menschen, Unternehmen und eine vernetzte Welt.",
+    "sub": "Angetrieben von Innovation, geleitet von Integrität und fokussiert auf eine bessere digitale Zukunft.",
+    "promise": "Wir sind nicht sicher, ob es das Beste ist, aber wir sind sicher, dass wir es kontinuierlich verbessern werden."
+  },
+  "about": {
+    "title": "Marke und Ausrichtung",
+    "body": [
+      "TMK Tech Group ist eine Technologiemarke, die sich auf die Entwicklung digitaler Produkte und Lösungen für Einzelpersonen, Unternehmen und Gemeinschaften weltweit konzentriert. Wir streben danach, Technologie, Kreativität und Benutzererlebnis zu verbinden, um im täglichen Leben und bei der Arbeit einen bedeutenden Mehrwert zu schaffen.",
+      "Unsere Entwicklungsstrategie besteht darin, ein diversifiziertes Technologie-Ökosystem mit dem Fokus auf Produktqualität, Skalierbarkeit, Sicherheit und kontinuierlicher Innovation aufzubauen. Wir verfolgen eine globale Perspektive, respektieren sprachliche und kulturelle Vielfalt und setzen auf nachhaltiges, langfristiges Wachstum."
+    ]
+  },
+  "vision": {
+    "title": "Vision",
+    "body": "Eine vertrauenswürdige globale Technologiemarke zu werden, die zu einer intelligenteren, sichereren, stärker vernetzten und zugänglicheren digitalen Zukunft für alle beiträgt."
+  },
+  "mission": {
+    "title": "Mission",
+    "body": "Nützliche, zuverlässige und zugängliche Technologieprodukte und -lösungen zu entwickeln; kreative Ideen in praktischen Nutzen zu verwandeln; das tägliche Leben und die Produktivität zu verbessern; und die Privatsphäre sowie die Interessen der Nutzer zu respektieren."
+  },
+  "values": {
+    "title": "Kernwerte",
+    "items": [
+      [
+        "Innovation",
+        "Kontinuierlich erforschen, lernen und verbessern, um neuen Mehrwert zu schaffen."
+      ],
+      [
+        "Qualität",
+        "Priorisierung von Zuverlässigkeit, Leistung und Benutzererlebnis bei jedem Produkt."
+      ],
+      [
+        "Integrität",
+        "Transparenz, Verantwortung und Integrität in jedem Handeln."
+      ],
+      [
+        "Nutzerfokus",
+        "Echte Nutzerbedürfnisse und -interessen in den Mittelpunkt unserer Entscheidungen stellen."
+      ],
+      [
+        "Sicherheit & Datenschutz",
+        "Informationssicherheit und Datenschutz bereits in der Designphase priorisieren."
+      ],
+      [
+        "Globales Denken",
+        "Vielfalt schätzen und eine weltweite Zugänglichkeit anstreben."
+      ],
+      [
+        "Nachhaltiges Wachstum",
+        "Dauerhaften Wert und kontinuierliche Verbesserung verfolgen."
+      ]
+    ]
+  },
+  "industriesSection": {
+    "title": "Unsere Branchen",
+    "sub": "Technologie über mehrere Branchen hinweg"
+  },
+  "industries": [
+    "Software & mobile Anwendungen",
+    "Gaming & interaktive Unterhaltung",
+    "Künstliche Intelligenz",
+    "Unternehmenslösungen",
+    "Bildungstechnologie",
+    "Cybersicherheit & Datentechnologie",
+    "Digitale Medien & Dienste",
+    "Geospatial-Technologie"
+  ],
+  "products": {
+    "title": "Produkte"
+  },
+  "contact": {
+    "title": "Lassen Sie uns gemeinsam die Zukunft gestalten"
+  },
+  "footer": {
+    "privacy": "Datenschutzrichtlinie",
+    "copyright": "© 2026 TMK Tech Group."
+  }
+}

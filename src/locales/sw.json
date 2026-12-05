@@ -1,0 +1,90 @@
+{
+  "title": "TMK Tech Group | Teknolojia Bila Mipaka",
+  "description": "TMK Tech Group ni chapa ya teknolojia inayolenga kutengeneza bidhaa na suluhisho za kidijitali kwa ajili ya watu binafsi, biashara, na jamii kote duniani.",
+  "nav": {
+    "about": "Kuhusu Sisi",
+    "industries": "Sekta",
+    "products": "Bidhaa",
+    "contact": "Mawasiliano"
+  },
+  "themeLabel": "Badili kati ya hali ya mwanga na kiza",
+  "langLabel": "Lugha",
+  "hero": {
+    "title": "Teknolojia Bila Mipaka.",
+    "lead": "Kujenga uzoefu wa kidijitali wenye maana kwa watu, biashara, na ulimwengu uliounganishwa.",
+    "sub": "Ikiongozwa na uvumbuzi, ikiongozwa na uadilifu, na ikilenga mustakabali bora wa kidijitali.",
+    "promise": "Hatuna hakika kama ni bora zaidi, lakini tuna hakika tutaendelea kuiboresha zaidi."
+  },
+  "about": {
+    "title": "Chapa na mwelekeo",
+    "body": [
+      "TMK Tech Group ni chapa ya teknolojia inayolenga kutengeneza bidhaa na suluhisho za kidijitali kwa ajili ya watu binafsi, biashara, na jamii kote duniani. Lengo letu ni kuchanganya teknolojia, ubunifu, na uzoefu wa mtumiaji ili kutoa thamani yenye maana katika maisha ya kila siku na kazi.",
+      "Mkakati wetu wa maendeleo ni kujenga mfumo ikolojia wa teknolojia uliotofautishwa kwa kuweka msisitizo kwenye ubora wa bidhaa, uwezo wa kukua, usalama, na uvumbuzi endelevu. Tunafuata mtazamo wa kimataifa, tunaheshimu anuwai ya lugha na utamaduni, na tunakumbatia ukuaji endelevu wa muda mrefu."
+    ]
+  },
+  "vision": {
+    "title": "Maono",
+    "body": "Kuwa chapa ya teknolojia ya kimataifa inayoaminika, ikichangia katika mustakabali wa kidijitali ulio na akili zaidi, salama zaidi, uliounganishwa zaidi, na unaofikiwa na kila mtu."
+  },
+  "mission": {
+    "title": "Dhamira",
+    "body": "Kutengeneza bidhaa na suluhisho za teknolojia zenye manufaa, za kuaminika, na zinazofikiwa; kubadilisha mawazo ya kibunifu kuwa thamani ya vitendo; kuboresha maisha ya kila siku na tija; na kuheshimu faragha na maslahi ya watumiaji."
+  },
+  "values": {
+    "title": "Maadili ya msingi",
+    "items": [
+      [
+        "Uvumbuzi",
+        "Kugundua, kujifunza, na kuboresha mara kwa mara ili kuunda thamani mpya."
+      ],
+      [
+        "Ubora",
+        "Kutoa kipaumbele kwa uaminifu, utendaji kazi, na uzoefu wa mtumiaji katika kila bidhaa."
+      ],
+      [
+        "Uadilifu",
+        "Kutenda kwa uwazi, uwajibikaji, na uadilifu."
+      ],
+      [
+        "Mwelekeo kwa Mtumiaji",
+        "Kuweka mahitaji na maslahi halisi ya mtumiaji katikati ya maamuzi wetu."
+      ],
+      [
+        "Usalama na Faragha",
+        "Kutoa kipaumbele kwa usalama wa taarifa na faragha kuanzia hatua ya usanifu."
+      ],
+      [
+        "Mtazamo wa Kimataifa",
+        "Kukumbatia anuwai na kujitahidi kufikiwa kote duniani."
+      ],
+      [
+        "Ukuaji Endelevu",
+        "Kutafuta thamani ya kudumu na uboreshaji unaoendelea."
+      ]
+    ]
+  },
+  "industriesSection": {
+    "title": "Sekta Zetu",
+    "sub": "Teknolojia katika sekta mbalimbali"
+  },
+  "industries": [
+    "Programu na Programu Tumizi za Simu",
+    "Michezo na Burudani Haringano",
+    "Akili Bandia",
+    "Suluhisho za Kibiashara",
+    "Teknolojia ya Elimu",
+    "Usalama wa Mtandao na Teknolojia ya Data",
+    "Vyombo vya Habari vya Kidijitali na Huduma",
+    "Teknolojia ya Maeneo"
+  ],
+  "products": {
+    "title": "Bidhaa"
+  },
+  "contact": {
+    "title": "Tujenge Mustakabali Pamoja"
+  },
+  "footer": {
+    "privacy": "Sera ya Faragha",
+    "copyright": "© 2026 TMK Tech Group."
+  }
+}
