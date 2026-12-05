@@ -3,7 +3,7 @@
 // va anh chup ChatGPT "Can website chinh thuc" (ten 8 linh vuc, "Technology across multiple industries",
 // "Let's Build the Future Together", email lien he). Cam them cau khong co trong 2 nguon tren.
 // 2026-12-05 anh: "bo tieng viet con lai lam du ngon ngu cac nuoc pho bien truoc"
-// -> 27 ngon ngu dong 1-27 cua E:\Onsite\game\LANGUAGES.md (bo chuan TMK chot 2026-09-29), khong co vi.
+// -> 27 ngon ngu theo bo chuan TMK chot 2026-09-29, khong co vi.
 // Chu goc: src/locales/en.json. Ban dich: src/locales/<ma>.json do tools/dich_site.py goi Gemini sinh ra.
 
 import en from './locales/en.json';
