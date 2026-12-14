@@ -70,6 +70,7 @@ export const privacyUrl = 'https://privacy.tmktechgroup.com/';
 
 // Tai khoan mang xa hoi chinh thuc (anh Truc gui 2026-12-14) - dung o footer + schema sameAs.
 export const socialLinks: [string, string][] = [
+  ['Facebook', 'https://www.facebook.com/profile.php?id=61596180882738'],
   ['X', 'https://x.com/tmktechgroup'],
   ['Instagram', 'https://www.instagram.com/tmktechgroup/'],
   ['Threads', 'https://www.threads.com/@tmktechgroup'],
