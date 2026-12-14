@@ -69,12 +69,13 @@ export const contactEmail = 'contact@tmktechgroup.com';
 export const privacyUrl = 'https://privacy.tmktechgroup.com/';
 
 // Tai khoan mang xa hoi chinh thuc (anh Truc gui 2026-12-14) - dung o footer + schema sameAs.
-// Cot 3 = file logo chinh chu trong public/icons/social/ (dung lam mask nen an mau theo chu chan trang).
-export const socialLinks: [string, string, string][] = [
-  ['Facebook', 'https://www.facebook.com/profile.php?id=61596180882738', 'facebook.svg'],
-  ['X', 'https://x.com/tmktechgroup', 'x.svg'],
-  ['Instagram', 'https://www.instagram.com/tmktechgroup/', 'instagram.svg'],
-  ['Threads', 'https://www.threads.com/@tmktechgroup', 'threads.svg'],
-  ['TikTok', 'https://www.tiktok.com/@tmktechgroup', 'tiktok.svg'],
-  ['Theta', 'https://app.theta.dk/profil/683972818113672', 'theta.png'],
+// Cot 3 = file logo chinh chu trong public/icons/social/, cot 4 = mau thuong hieu (Simple Icons hex,
+// Theta lay mau den cua icon chinh chu). Logo dat trong vong tron nen trang.
+export const socialLinks: [string, string, string, string][] = [
+  ['Facebook', 'https://www.facebook.com/profile.php?id=61596180882738', 'facebook.svg', '#0866FF'],
+  ['X', 'https://x.com/tmktechgroup', 'x.svg', '#000000'],
+  ['Instagram', 'https://www.instagram.com/tmktechgroup/', 'instagram.svg', '#FF0069'],
+  ['Threads', 'https://www.threads.com/@tmktechgroup', 'threads.svg', '#000000'],
+  ['TikTok', 'https://www.tiktok.com/@tmktechgroup', 'tiktok.svg', '#000000'],
+  ['Theta', 'https://app.theta.dk/profil/683972818113672', 'theta.png', '#000000'],
 ];
