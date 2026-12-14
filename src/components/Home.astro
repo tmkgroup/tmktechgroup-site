@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { LANGS, strings, langInfo, pathOf, industryIcons, valueIcons, contactEmail, privacyUrl, type Lang } from '../i18n';
+import { LANGS, strings, langInfo, pathOf, industryIcons, valueIcons, contactEmail, privacyUrl, socialLinks, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -13,6 +13,18 @@ const ic = (n: string) => `/icons/${n}.png`;
 const site = 'https://tmktechgroup.com';
 const canonical = `${site}${pathOf(lang)}`;
 const langMap = Object.fromEntries(LANGS.map((l) => [l[0], pathOf(l[0])]));
+// Schema Organization: Google doi chieu sameAs de xac nhan cac tai khoan mang xa hoi
+// cung thuoc thuong hieu nay (anh Truc 2026-12-14).
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'TMK Tech Group',
+  url: `${site}/`,
+  logo: `${site}/logo-full.png`,
+  email: contactEmail,
+  description: c.description,
+  sameAs: socialLinks.map((s) => s[1]),
+};
 ---
 
 <!doctype html>
@@ -32,6 +44,7 @@ const langMap = Object.fromEntries(LANGS.map((l) => [l[0], pathOf(l[0])]));
     <meta property="og:description" content={c.description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(orgSchema)}></script>
     <script is:inline>
       (function () {
         var s = localStorage.getItem('theme');
@@ -155,6 +168,11 @@ const langMap = Object.fromEntries(LANGS.map((l) => [l[0], pathOf(l[0])]));
       <div class="wrap flex flex-wrap items-center justify-between gap-4 py-8 text-sm">
         <span class="font-semibold">TMK Tech Group</span>
         <a href={privacyUrl} class="hover:opacity-80">{c.footer.privacy}</a>
+        <nav class="flex flex-wrap items-center gap-x-4 gap-y-2">
+          {socialLinks.map(([name, href]) => (
+            <a href={href} rel="me noopener" target="_blank" aria-label={name} class="hover:opacity-80">{name}</a>
+          ))}
+        </nav>
         <span>{c.footer.copyright}</span>
       </div>
     </footer>

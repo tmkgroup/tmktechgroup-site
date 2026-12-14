@@ -67,3 +67,12 @@ export const valueIcons = [
 
 export const contactEmail = 'contact@tmktechgroup.com';
 export const privacyUrl = 'https://privacy.tmktechgroup.com/';
+
+// Tai khoan mang xa hoi chinh thuc (anh Truc gui 2026-12-14) - dung o footer + schema sameAs.
+export const socialLinks: [string, string][] = [
+  ['X', 'https://x.com/tmktechgroup'],
+  ['Instagram', 'https://www.instagram.com/tmktechgroup/'],
+  ['Threads', 'https://www.threads.com/@tmktechgroup'],
+  ['TikTok', 'https://www.tiktok.com/@tmktechgroup'],
+  ['Theta', 'https://app.theta.dk/profil/683972818113672'],
+];
