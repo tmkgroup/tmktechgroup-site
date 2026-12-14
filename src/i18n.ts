@@ -69,11 +69,12 @@ export const contactEmail = 'contact@tmktechgroup.com';
 export const privacyUrl = 'https://privacy.tmktechgroup.com/';
 
 // Tai khoan mang xa hoi chinh thuc (anh Truc gui 2026-12-14) - dung o footer + schema sameAs.
-export const socialLinks: [string, string][] = [
-  ['Facebook', 'https://www.facebook.com/profile.php?id=61596180882738'],
-  ['X', 'https://x.com/tmktechgroup'],
-  ['Instagram', 'https://www.instagram.com/tmktechgroup/'],
-  ['Threads', 'https://www.threads.com/@tmktechgroup'],
-  ['TikTok', 'https://www.tiktok.com/@tmktechgroup'],
-  ['Theta', 'https://app.theta.dk/profil/683972818113672'],
+// Cot 3 = file logo chinh chu trong public/icons/social/ (dung lam mask nen an mau theo chu chan trang).
+export const socialLinks: [string, string, string][] = [
+  ['Facebook', 'https://www.facebook.com/profile.php?id=61596180882738', 'facebook.svg'],
+  ['X', 'https://x.com/tmktechgroup', 'x.svg'],
+  ['Instagram', 'https://www.instagram.com/tmktechgroup/', 'instagram.svg'],
+  ['Threads', 'https://www.threads.com/@tmktechgroup', 'threads.svg'],
+  ['TikTok', 'https://www.tiktok.com/@tmktechgroup', 'tiktok.svg'],
+  ['Theta', 'https://app.theta.dk/profil/683972818113672', 'theta.png'],
 ];

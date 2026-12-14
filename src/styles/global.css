@@ -124,3 +124,15 @@ body {
     display: none;
   }
 }
+
+/* Logo mang xa hoi: dung file logo chinh chu lam mask -> icon an mau chu cua chan trang,
+   doc duoc ca nen sang lan nen toi (anh Truc 2026-12-14: "thay icon nen tang cho cai ten"). */
+.social-ico {
+  background-color: currentColor;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
